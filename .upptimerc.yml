@@ -15,6 +15,12 @@ sites:
     url: https://hpgt.com/api/radioid
     expectedStatusCodes:
       - 405
+  - name: Foto- og videokonkurransen
+    slug: konkurranse
+    # Oppe = appen og databasen svarer, og slettingen av personopplysninger er ikke forsinket («deletion»: «late»)
+    url: https://konkurranse.hpgt.com/api/health
+    __dangerous__body_down_if_text_missing: '"ok":true'
+    __dangerous__body_down: '"deletion":"late"'
   - name: flysteder.hpgt.com
     slug: flysteder
     url: https://flysteder.hpgt.com/
@@ -29,7 +35,7 @@ status-website:
   logoUrl: https://hpgt.com/assets/img/hpgt-logo.png
   favicon: https://hpgt.com/favicon.ico
   name: HPGT driftsstatus
-  introTitle: "Driftsstatus for hpgt.com og flysteder.hpgt.com"
+  introTitle: "Driftsstatus for hpgt.com, konkurranse.hpgt.com og flysteder.hpgt.com"
   introMessage: "Sidene sjekkes hvert 5. minutt. Sjekken kjører hos GitHub, uavhengig av Cloudflare der sidene ligger. Ser du en feil som ikke står her, kan du [melde fra](https://hpgt.com/meld-feil/)."
   navbar:
     - title: Status

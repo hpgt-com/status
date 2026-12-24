@@ -1,6 +1,6 @@
 # status
 
-Driftsstatus for [hpgt.com](https://hpgt.com) og [flysteder.hpgt.com](https://flysteder.hpgt.com), på
+Driftsstatus for [hpgt.com](https://hpgt.com), [konkurranse.hpgt.com](https://konkurranse.hpgt.com) og [flysteder.hpgt.com](https://flysteder.hpgt.com), på
 **[status.hpgt.com](https://status.hpgt.com)**. Laget med [Upptime](https://upptime.js.org): GitHub Actions sjekker
 adressene hvert 5. minutt, lagrer resultatene her og lager en sak når noe går ned (lukkes når det er oppe igjen).
 Sjekken kjører hos GitHub, ikke hos Cloudflare der sidene ligger, så den virker også når Cloudflare er nede.
@@ -21,7 +21,7 @@ Sjekken kjører hos GitHub, ikke hos Cloudflare der sidene ligger, så den virke
 ## Hva som sjekkes
 
 Står i [`.upptimerc.yml`](.upptimerc.yml): hpgt.com, skjemaene på hpgt.com (workeren svarer 405 på GET),
-flysteder.hpgt.com og datatjenesten (`data.hpgt.com/v1/status.json` må svare og melde `"ok":true`). En ny adresse legges
+konkurranse.hpgt.com (`/api/health` må melde `"ok":true` og ikke `"deletion":"late"`), flysteder.hpgt.com og datatjenesten (`data.hpgt.com/v1/status.json` må svare og melde `"ok":true`). En ny adresse legges
 til der, med en pull request.
 
 ## Workflowene
